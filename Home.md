@@ -1,1 +1,1 @@
-Welcome to the acme wiki!
+Acme seeks to standardize application development procedures. Initially the project's proposes several specifications outlining the basis for any application complete with logging and runtime extensions.
