@@ -1,1 +1,1 @@
-Acme seeks to standardize application development procedures. Initially the project's proposes several specifications outlining the basis for any application complete with logging and runtime extensions.
+Acme is designed to be a flexible and powerful toolkit for building machine learning models and other differentiable programs. The library has two primary features, a set of macros for differentiating expressions in scope and a `Tensor<T>` object.
