@@ -1,1 +1,0 @@
-Acme seeks to implement a complete application framework, primarily targeting WebAssembly (WASM). More specifically, acme leverages the WebAssembly System Interface (WASI) API with Routers, configurable backends, and more.
